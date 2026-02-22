@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Registration Successful</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.success-box{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    width:400px;
+    box-shadow:0 0 25px rgba(0,0,0,0.3);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.checkmark{
+    font-size:60px;
+    color:white;
+    background:#28a745;
+    width:100px;
+    height:100px;
+    line-height:100px;
+    border-radius:50%;
+    margin:0 auto 20px;
+    animation: pop 0.5s ease-in-out;
+}
+
+a{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:#667eea;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    transition:0.3s;
+}
+
+a:hover{
+    background:#28a745;
+    transform:scale(1.05);
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes pop{
+    from{transform:scale(0);}
+    to{transform:scale(1);}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="success-box">
+    <div class="checkmark">✓</div>
+    <h1>Registration Successful!</h1>
+    <p>Thank you for registering. Your form has been submitted successfully.</p>
+    <a href="index.html">Go Back to Form</a>
+</div>
+
+</body>
+</html>
